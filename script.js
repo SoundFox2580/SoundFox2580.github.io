@@ -181,7 +181,7 @@ function render(){
 
 /* ---------- 目录页 ---------- */
 function renderList(){
-  document.title = 'KULALUO/' + document.getElementById('siteName').textContent;
+  document.title = 'KULARUO/' + document.getElementById('siteName').textContent;
 
   const rows = ARCHIVES.map(a => `
     <tr data-id="${a.id}">
