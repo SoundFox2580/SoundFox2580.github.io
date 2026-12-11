@@ -17,7 +17,7 @@
 const ARCHIVES = [
   {
     id: 'A-001',
-    no: 'SSS',
+    no: 'S',
     title: '负极点',
     category: '001',
     summary: '目前状态良好。',
@@ -46,7 +46,7 @@ const ARCHIVES = [
 	
 {
     id: 'A-002',
-    no: 'SSS',
+    no: 'S',
     title: '正位数',
     category: '002',
     summary: '目前状态良好。',
@@ -76,7 +76,7 @@ const ARCHIVES = [
 	
 {
     id: 'A-003',
-    no: 'SSS',
+    no: 'S',
     title: '点破',
     category: '003',
     summary: '已死亡',
@@ -102,7 +102,7 @@ const ARCHIVES = [
 	
 {
     id: 'A-004',
-    no: 'SSS',
+    no: 'S',
     title: '由辣',
     category: '004',
     summary: '已死亡',
@@ -128,7 +128,7 @@ const ARCHIVES = [
 	
 {
     id: 'A-005',
-    no: 'SS',
+    no: 'A',
     title: '赤发鬼',
     category: '005',
     summary: '已死亡',
@@ -154,7 +154,7 @@ const ARCHIVES = [
 
 {
     id: 'A-006',
-    no: 'SS',
+    no: 'A',
     title: '晨星',
     category: '006',
     summary: '已死亡',
@@ -184,7 +184,7 @@ const ARCHIVES = [
 
 {
     id: 'A-007',
-    no: 'SS',
+    no: 'A',
     title: 'Q-T-E',
     category: '007',
     summary: '已死亡',
@@ -213,7 +213,7 @@ const ARCHIVES = [
 
 {
     id: 'A-008',
-    no: 'SS',
+    no: 'A',
     title: '毁灭手',
     category: '008',
     summary: '已死亡',
@@ -242,7 +242,7 @@ const ARCHIVES = [
 
 {
     id: 'A-009',
-    no: 'SS',
+    no: 'A',
     title: '右',
     category: '009',
     summary: '通缉中-已逃离',
@@ -264,6 +264,35 @@ const ARCHIVES = [
       {
         p: [
           'A批注:F死了，M313-A后续待研究。目前M312-A研究充分，可以继续使用。',
+        ]
+      }
+    ]
+  },
+
+{
+    id: 'A-010',
+    no: 'A',
+    title: '点辰',
+    category: '010',
+    summary: '已逃离-已击毙',
+    sections: [
+      {
+        p: [
+          '点辰，人造人工兵器，现已逃离旧库拉洛实验水箱，目前已击毙，代号010。'
+        ]
+      },
+      {
+        list: [
+          '101 年02月：点辰原身死亡，死亡方式为■■■■■。原身姓名为“■■”',
+          '101 年04月：点辰原身进行侵入性实验，实验失败。',
+          '102 年01月：点辰原身进行M312-A替换性实验，实验成功。点辰失去原身的全部记忆。',
+		  '102 年02月：在【贝肯罗塔】事件中逃离。'
+		  '102 年10月：在流放地通过远程手段消除头颅击毙。'
+        ]
+      },
+      {
+        p: [
+          'A批注:暂无',
         ]
       }
     ]
